@@ -1,0 +1,14 @@
+{
+  "game": "stickfall",
+  "ads": true,
+  "video": true,
+  "full": true,
+  "banner": false,
+  "card": false,
+  "videoId": "",
+  "fullId": "",
+  "bannerId": "",
+  "cardId": "",
+  "freeMatches": 2,
+  "secondsApart": 90
+}
